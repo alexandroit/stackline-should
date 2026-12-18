@@ -1,6 +1,6 @@
 /*!
  * @stackline/should - test framework agnostic BDD-style assertions
- * @version v1.0.4
+ * @version v1.0.5
  * @author TJ Holowaychuk <tj@vision-media.ca>, Denis Bardadym <bardadymchik@gmail.com>
  * @link https://alexandro.net/docs/vanilla/should/
  * @license MIT
